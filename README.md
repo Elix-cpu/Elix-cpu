@@ -1,5 +1,5 @@
 ## Hi there 👋
-Hello! My name is Elisa and I am studying Engineering Technology.
+Hello! My name is Elisa and I am in my second year of Chemical Engineering.
 
 I am currently learning how to code and in my free time I love to draw.
 
